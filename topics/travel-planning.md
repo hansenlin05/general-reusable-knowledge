@@ -64,6 +64,16 @@ document checklists (yomooo, checklistforge, visaclick). Convergent rules:
 - On the departure day of a multi-night stay, do not route back to the hotel:
   check out with luggage, confirm storage at the day's destination in advance,
   and go directly from there to the departure station.
+- Bundled multi-attraction tickets frequently require all included venues to be
+  visited on the same single day, even when the itinerary spreads those venues
+  across different days. Verify the validity rule before recommending a bundle:
+  a same-day bundle silently breaks split-day plans, and once one venue's visit
+  is weather-contingent (decided on the day), even a valid bundle is worse than
+  separate tickets because it forces prepayment on an uncertain decision.
+- City-style passes save money only when the schedule actually accommodates the
+  extra included attractions. When the binding constraint is time, not price, a
+  pass changes nothing and should be declined with that reasoning stated
+  explicitly.
 - Late-evening arrivals need the final leg home planned in advance (transit
   cutoffs, taxi availability at the border/after customs).
 - Cross-border shopping: keep receipts together for inspection; know the duty
