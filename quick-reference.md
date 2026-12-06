@@ -20,6 +20,9 @@
 | 用数据推动行动 | 数据点 → 短故事 → 回到数据 | [叙事](topics/storytelling.md) |
 | 讲故事 | Five Pillars + SCR + 一分钟自检 | [叙事](topics/storytelling.md) |
 | 冷接触 | Cold Email 六件套 + Elevator Pitch | [职业沟通](topics/career-communication.md) |
+| 选择题不会做 | 填满 → 遮选项预判 → 排除法四核对 → 二选一再用线索 | [考试作答](topics/exam-strategy.md) |
+| 判断一条蒙题口诀是否可信 | 正确基线 k/4 → 置换检验 → 分半稳定 → 跨样本一致 | [考试作答](topics/exam-strategy.md) |
+| 数值题估答案范围 | 先定数量级与正负号，动笔前排掉荒谬项 | [考试作答](topics/exam-strategy.md) |
 
 ## 通用流程
 
@@ -44,6 +47,9 @@
 - 故事把自己当英雄、细节淹没主线、情感越界变操纵。
 - 冷邮件能发给任何人，等于没人读。
 - 警告被埋在术语与数据里，或语言清晰但到不了能行动的人手中。
+- 判断题把集合基线固定当 25%，把逻辑必然当信号。
+- 只看命中率不看基线，把高基线的线索当发现。
+- 见绝对词就划，忽略命题人的反向利用。
 
 ## 双语术语表
 
@@ -76,4 +82,10 @@
 | SCR: Situation–Complication–Resolution | 情境–冲突–解决 |
 | Cold Email / Elevator Pitch | 冷邮件 / 电梯演讲 |
 | RATS | 成就语句模型 |
+| Baseline (k/4) | 集合类命题的随机基线 |
+| Net lift | 净提升，命中率减基线 |
+| Permutation test | 置换检验 |
+| Split-half stability | 分半稳定性 |
+| Distractor | 干扰项 |
+| Negative wording (NOT / EXCEPT) | 反向问法 |
 | Feasibility Report / Sponsorship Proposal | 可行性报告 / 赞助提案 |

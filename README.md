@@ -14,6 +14,7 @@
 | 报告 | [`topics/reporting.md`](topics/reporting.md) | 如何面向多受众组织长文档 |
 | 叙事 | [`topics/storytelling.md`](topics/storytelling.md) | 如何让数据被记住、让人愿意相信 |
 | 职业沟通 | [`topics/career-communication.md`](topics/career-communication.md) | 简介、简历、冷邮件、电梯演讲与人脉 |
+| 考试作答 | [`topics/exam-strategy.md`](topics/exam-strategy.md) | 选择题不会做时怎么拿分，如何判断一条蒙题口诀可信 |
 
 根目录 [`quick-reference.md`](quick-reference.md) 提供场景速答、通用流程、易错点与双语术语表；[`_templates/note.md`](_templates/note.md) 是新增主题的骨架。
 
