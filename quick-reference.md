@@ -24,6 +24,23 @@
 | 判断一条蒙题口诀是否可信 | 正确基线 k/4 → 置换检验 → 分半稳定 → 跨样本一致 | [考试作答](topics/exam-strategy.md) |
 | 数值题估答案范围 | 先定数量级与正负号，动笔前排掉荒谬项 | [考试作答](topics/exam-strategy.md) |
 
+## 工作方法场景
+
+2026-12-05 起并入的跨项目工作方法，入口如下：
+
+| 场景 | 首选入口 | 详见 |
+|---|---|---|
+| 英文正文怕被读出机器味 | 硬限制七条 + 自检清单 + 讲稿断句规则 | [英文写作与去 AI 味](topics/english-writing-and-humanizing.md) |
+| 递交前审计代码、数字或引用 | 过程证据优先 + 审计执行清单 | [审计方法论](topics/audit-methodology.md) |
+| 整改 APA 参考表与目录字段 | 参考表五道闸门 + 批量整改机械动作 | [APA 与引用审计](topics/apa-and-citation.md) |
+| 合并与递交团队交付物 | 先分类再定合并方向 + 递交前核对 | [团队交付物审计](topics/team-deliverable-audit.md) |
+| 制作幻灯片、口播稿或赞助信 | 可读性下限 + 收尾行动号召 + 单一口径引用表 | [创作调研](topics/creation-research.md) |
+| 海报排版溢出或文字越界 | 逐格独立审计 + 渲染驱动修复 | [海报排版审计](topics/poster-layout-audit.md) |
+| 从零搭海报设计系统 | 设计系统 + 编辑红线 + 递交门禁 | [海报制作经验](topics/poster-production-experience.md) |
+| 写或审 R / Python 分析链 | 相对路径 + 可复现性 + 基础管道 `\|>` | [R 与 Python 工作约定](topics/r-and-python.md) |
+| 评估人类审阅者会注意什么 | 文本与代码信号 + 安全模仿习惯 | [人类审阅信号](topics/human-review-signals.md) |
+| 规划行程或制作旅行文档 | 行业共识 + 硬性时间链 + 文档分层 | [旅行规划](topics/travel-planning.md) |
+
 ## 通用流程
 
 适用于"需要让别人理解并行动"的多数任务：
