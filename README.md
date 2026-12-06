@@ -16,12 +16,29 @@
 | 职业沟通 | [`topics/career-communication.md`](topics/career-communication.md) | 简介、简历、冷邮件、电梯演讲与人脉 |
 | 考试作答 | [`topics/exam-strategy.md`](topics/exam-strategy.md) | 选择题不会做时怎么拿分，如何判断一条蒙题口诀可信 |
 
+## 工作方法与交付物主题
+
+2026-12-05 从 `hansenlin05/agent-shared-knowledge` 迁入。这些主题是跨项目可复用的通用方法，与 AI 协作规范分库后归入本库；正文保持原样，旧路径在该仓库只留指针。
+
+| 主题 | 路径 | 解决的问题 |
+|---|---|---|
+| 英文写作与去 AI 味 | [`topics/english-writing-and-humanizing.md`](topics/english-writing-and-humanizing.md) | 英文正文提示词、硬限制、自检、讲稿断句与口语口径 |
+| APA 与引用审计 | [`topics/apa-and-citation.md`](topics/apa-and-citation.md) | 参考表与正文引用交叉核对、APA 7 批量整改 |
+| 审计方法论 | [`topics/audit-methodology.md`](topics/audit-methodology.md) | 过程证据优先、代码注释红线、联网调研取证与落盘标准 |
+| 团队交付物审计 | [`topics/team-deliverable-audit.md`](topics/team-deliverable-audit.md) | 成员原句溯源、互评边界、文档合并与递交前核对 |
+| 创作调研 | [`topics/creation-research.md`](topics/creation-research.md) | 口播稿、幻灯片、海报、赞助信与法律请求函的可读性证据 |
+| 海报排版审计 | [`topics/poster-layout-audit.md`](topics/poster-layout-audit.md) | 表格截断、文本框溢出、逐格审计与边界修复 |
+| 海报制作经验 | [`topics/poster-production-experience.md`](topics/poster-production-experience.md) | 设计系统、编辑红线、渲染驱动的排版修复 |
+| R 与 Python 工作约定 | [`topics/r-and-python.md`](topics/r-and-python.md) | 路径、可复现性、数据处理、输出审计与管道操作符 |
+| 人类审阅信号 | [`topics/human-review-signals.md`](topics/human-review-signals.md) | 文本与代码层面人类实际注意到的信号及安全模仿 |
+| 旅行规划 | [`topics/travel-planning.md`](topics/travel-planning.md) | 行程规划、旅行文档制作、硬性时间链与版本分层 |
+
 根目录 [`quick-reference.md`](quick-reference.md) 提供场景速答、通用流程、易错点与双语术语表；[`_templates/note.md`](_templates/note.md) 是新增主题的骨架。
 
 ## 收录原则
 
 1. 一条知识只回答三件事：解决什么问题、按什么标准判断、什么情况下会出错。
-2. 中文讲解，术语保留英文原文，便于跨领域检索。
+2. 讲解语言跟随文件：原沟通主题以中文讲解、术语保留英文；迁入的工作方法文件保持原语言（含英文文件），不因入库而翻译。
 3. 同一方法只在一处展开，其他地方用链接指向；不复制正文。
 4. 不收录个人信息、成绩、作业原件和任何不适合公开的材料。
 5. 资料有缺口就标明缺口，不用推测补齐。
