@@ -42,4 +42,6 @@ Each file's first two lines state its layer and its counterpart. When updating o
 
 - Superseded entries: when a newer entry replaces an older one in the same file, compress the old entry to one pointer line ("superseded by section N, date"). Two full versions of the same rule must not coexist in one file.
 - Distillation trigger: any `topics/` file above 30 KB or above ten dated sections gets a merge pass in the next session — dated content is distilled into the topic's own subsections, and the dates collapse into a one-line revision history at the file end.
+- Escalation path: when the same pitfall is recorded a second time in `agent-shared-knowledge/PITFALLS.md`, promote it in the same turn into a preventive rule in `PREFERENCES.md` with the date it was set, and compress the pitfall entry to a pointer. Recording a mistake twice without changing the rule means the loop is closed only on paper.
+- Applicability markers: every `topics/` entry states its scope and the condition under which it stops being valid (for example, a detector hit rate that decays as models change). Check both lines before applying a method, and combine with the distillation trigger above when a dated section is superseded.
 - Repository descriptions are part of the contract: a visibility or scope change rewrites the GitHub description in the same turn.
