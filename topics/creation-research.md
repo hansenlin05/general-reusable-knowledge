@@ -402,3 +402,10 @@ For document types that are unfamiliar, check the standard composition, readabil
 - 中文手写体选型（密集速查表，实测）：`ZCOOL KuaiLe`（站酷快乐体）最佳——清晰、不连笔、手写感自然；`STXINGKA`（行楷）、`FZSTK`（舒体）连笔/变形，小字号难辨；`SIMYOU`（幼圆）是印刷圆体非手写。判据与英文一致：密集件优先辨认度，其次笔迹味。
 - XeLaTeX 中英分手写字体写法：`\setmainfont{LatinHand.ttf}[Path=./fonts/]` + `\setCJKmainfont{CJKHand.ttf}[Path=./fonts/]` **且** `\setCJKsansfont` 也要带同样的 Path。正文若 `\renewcommand{\familydefault}{\sfdefault}`，只设 main 不设 sans 会导致中文回退到拉丁字体、大量缺字。系统已安装字体直接写文件名，不要加 `[Path=]`。
 - Google Fonts 中文字体常缺间隔号 `·`（U+00B7）等拉丁标点；用 `\newfontfamily` 切到含该字形的系统字体并显式包裹即可。
+
+## Academic paper exhibit spacing
+
+- Keep figure and table titles and notes at the same line spacing as body text. A single-spaced caption under a 1.5-spaced body creates a visible seam even when every element is technically present.
+- Main economics guidance does not require a blank line before or after every exhibit. AEA guidance asks for 1.5 spacing throughout and uses horizontal rules plus white space for table structure. APA allows one blank double-spaced line between an embedded figure and text. State the chosen guide before editing.
+- In published economics papers, hierarchy comes from title position and smaller note type: table titles above tables, figure titles above figures, notes below, source after other notes. Copying that hierarchy is safer than adding ad hoc blank paragraphs.
+- When a style defines alignment or indent, check every exhibit for paragraph-level overrides. One or two captions without overrides can look visibly different from the rest.
