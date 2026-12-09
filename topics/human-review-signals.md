@@ -139,3 +139,66 @@
 - 针对"删掉离群点"的反馈，先核对反馈指向哪一张图。同一研究常有原始散点与调整后散点两版，其中只有一版含该点。未核对就改图会误伤不含离群点的版本。
 - 使用比例类解释变量时，审阅者会要求正文说明为何选这一口径，只写局限不够。正面理由与替代口径的检验结果要分开写。
 - 涉及整套图的一致风格时，先判断哪些对象该统一。遵守期刊惯例的表格通常保持黑白，统一色调只作用于图，避免为"一致"破坏排版规范。
+
+## 八、维基原页 2026-12-08 版增量复核
+
+2026-12-08 抓取 Wikipedia:Signs of AI writing 当前版全文（约 17 万字符），与第一、二、四节逐条比对。仅列原页新增或本文件此前未覆盖的内容；已覆盖项不重复。来源与第五节同页，版本为 2026-12-08 抓取。
+
+### 检索失败声明与"纠正性框架"（原页 WP:AIDISCLAIMER，三段演化）
+
+- 2023–2024：说教式免责（"it's important to note/remember"），对想象中的读者给安全或法域提醒；对应 GPT-4 system card 里的 "partial refusals"。
+- 2024–2025：检索增强失败模式。找不到来源时宣称 "not widely documented" "limited in the provided search results"，再接 "likely" 式推测；个人生活未知项写成 "maintains a low profile" "keeps personal details private"。注意推测包含"该信息未被公开记录"这一断言本身，可能完全虚构。
+- 2026 年中起（约 GPT-5.6，2026-07 发布后）：三种"纠正性框架"——①"should be treated as X rather than Y"式负向平行（X 为推测/主观/象征，Y 为确定/已证实）；②"available information does not establish [结论]"；③"should not be confused with"（可靠性低于前两种）。
+- 触发词：While specific details are limited/scarce、not widely available/documented/disclosed、in the provided/available sources/search results、should be treated/presented as...rather than...、based on available information、does not by itself establish。
+
+### 编辑摘要（WP:AISUMMARY）——可直接平移到 commit message 审计
+
+- AI 摘要遵循僵硬模板；偏离模板越多越像人。含行业缩写（如 "ce"）的摘要几乎不会是纯 AI。
+- 年代演化：早期（2023–2025）第一人称 + AI 词汇 + emoji + Markdown 残留；近期（2026 起）转为对流程与合规的穷举式陈述。
+- 合规保证堆叠："ensured adherence to / refined / enhanced / streamlined / in compliance with / encyclopedic tone / clarity / flow"，单条摘要罗列多种互不相关的"改进"是强信号。真人引用规范只有两种形态：给其他编辑看的评论（"Please cite a reliable source, see WP:CITE"）或极简的"per MOS:X"；不会解释"这是在 Wikipedia 上"这类废话。
+- "preserved / retained / avoided / ensured"类陈述：真人摘要不会提自己"没改什么"；这正是提示词"改 X 但保留 Z"的产物，常与合规堆叠连用（"Revised [section] to [improve] [quality] while preserving [thing]"）。
+- 引用存在感过度强调："added sourced/verified content""independent/reliable/secondary sources"复述的是规范用语而非内容本身；真人提及引用通常一句带过（"Added a source for Kismet"）。
+- 参数与标记细节过度罗列：摘要里逐项写出参数名、括号等号等原样标记、术语化的"inline citations / internal links"，粒度超过真人手写（除非是工具生成的套话）。
+- "Addressing reviewer feedback by improving X, Y, Z"——把显而易见的事当作信息陈述，真人不需要说。
+- 平移要点：commit message 中出现合规保证堆叠、"while preserving"、引用存在感自夸、参数级流水账，四者同源同判。
+
+### 词汇表按模型时代细化（替代第二节第 40 行的粗分期）
+
+- 2023–2024 中（GPT-4）：Additionally, boasts, bolstered, crucial, delve, emphasizing, enduring, garner, intricate, interplay, key, landscape, meticulously, pivotal, underscore, tapestry, testament, valuable, vibrant。
+- 2024 中–2025 中（GPT-4o）：align with, bolstered, crucial, emphasizing, enhance, enduring, fostering, highlighting, pivotal, showcasing, underscore, vibrant。
+- 2025 中–2026 中（GPT-5）：emphasizing, enhance, highlighting, showcasing，外加对知名度/归属/媒体报道的模板化强调。
+- 2026 中起（GPT-6）：challenge, clearer, dependable, echoed, foster, leverage, matters, multifaceted, practical, prioritize, quietly, steady, universally；句式更短（8–20 词硬约束），句号逗号更密。
+- Grok 方言：过度使用貌似科学的 causal、empirical、correlate，且 2026 年仍在过度使用 underscore。
+- 两条精度边界：过度使用是逐词的，不能推广到同义词（A 词高频不代表其同义词也高频）；注意字面义（underscore 可指下划线或配乐）。delve 的轨迹供参照：2023 高频→2024 后期下降→2025 锐减。
+
+### 破折号的反转信号（WP:AIDASH，2026-09 起更新）
+
+- 旧行为：AI 滥用空格包围的 em dash（—），用于"punched up"式强调；2026-07 研究：当代模型中只有 Claude 的 em dash 密度高于职业写作者，ChatGPT 已低于真人。
+- 新行为：2026-09 起新模型被硬编码完全不用 em dash（自 GPT-5.1 起明显），副作用是标点种类骤减——逗号句号占比超过真人文本，**标点单调本身成了新的 AI 信号**。
+- 对模仿的含义：目标是标点自然多样，不是系统性禁用某一种标点；全文零 em dash + 句式均匀现在反而像机器。
+
+### 引用与其他新条目
+
+- 过期 access-date：引用的 access-date 早于编辑日期（如 2025-12 创建的条目带 2024-12 的 access-date）。新模型已少犯；但复制引用、离线作业、批量迁移都可能合法产生，只能单向使用。
+- 引用指向搜索引擎结果页而非来源本身（原页 Links to searches 节）。
+- 词形雅变（elegant variation，WP:AIELEVAR）：重复惩罚使 AI 回避复用同一词，同一事物在一篇里换三四个说法。注意反向误伤：非英语母语者也被教导避免重复（如意大利学校教学），不能仅凭避重复判 AI。
+- 交付物中的"未来动作注释"：LLM 生成的 infobox 编辑会留下 HTML 注释指示"有来源后补充""上传到 Commons"，与模板自带的样板注释不同。平移：交付文件里出现没人跟进的"此处后续补充 X"类注释是信号。
+- 自夸式提交声明：草稿正文里写给审阅者的"本文是中立且有可靠来源的传记……符合 WP:RS/WP:BLP"。平移：README/封面信开头对自身质量的合规性自夸。
+- 预置状态标记：交付物携带生成流程的状态脚手架（预先置为 declined 的评审模板、不该存在的保护模板）。
+- 突然的风格断层：同一作者的其他文本（尤其早于 2022-11）语法平平，新增文本突然完美；长期用 AI 的作者，其文本风格会随模型代际逐年漂移。风格跨年代保持一致则更像人。
+- 知识截止声明（2022–2023，历史）："as of my last knowledge update"；现罕见，可作定年。
+- 戛然而止（abrupt cut-offs）：文本在句中截断，可能是 token 限制；也见于复制粘贴损坏或抄袭，非可靠信号。
+- 聊天残留英文补全（与第二节中文清单互补）：I hope this helps、Of course!、Certainly!、You're absolutely right!、Would you like...、is there anything else、let me know、here is a...、[check/verify/confirm]...before [publishing/submitting]。
+- 模板化用户页（WP:AIUSERPAGE）：固定格式 + "Welcome To My User Page! / About Me / My Interests / Let's Connect!"式标题 + emoji + Markdown 粗体残留。对个人主页真实性审计直接适用：个人主页出现这组标题与组件堆砌，是 AI 生成用户页的典型形态。
+
+### 模型差异与内容偏差
+
+- 各模型有独特 idiolect：ChatGPT/Grok 倾向铺陈大背景、篇幅长；Gemini/Claude 更精炼。ChatGPT 历来是 Wikipedia 编辑中最常用的。
+- 训练数据偏差（WP:AIBIAS）：西方语料偏斜；低资源语言的幻觉率更高。
+
+### 定年规则汇总（本节新增锚点与既有规则合并）
+
+- 文本早于 2022-11-30（ChatGPT 公测）→ 可排除 AI。
+- 纠正性框架声明早于 2026-07 → 判 AI 可能性大幅下降。
+- 全文零 em dash + 标点单调 → 指向 2026-09 之后的新模型。
+- 词汇按模型时代分组（见上表）；同一文本内多时代词汇混杂时，单时代判断的置信度下降。
