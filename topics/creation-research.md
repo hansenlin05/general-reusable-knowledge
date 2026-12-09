@@ -416,3 +416,8 @@ For document types that are unfamiliar, check the standard composition, readabil
 - Horizontal rules alone (top, header separator, bottom; no vertical lines) reproduce the booktabs look seen in published economics tables. Right-align numeric columns and left-align variable labels for scannability.
 - Published papers often use a smaller note font, but a fixed 12-point brief overrides that. Keep the note font at body size and use 1.5 spacing there too; the result is more compliant even if it differs from journal camera-ready copy.
 - Keep captions with their exhibits using keep-with-next. A caption that floats away from its table or figure is a bigger defect than the missing blank line it was meant to replace.
+
+## Caption bolding and counted prose
+
+- Reference papers disagree on caption bolding. One Journal of Economic Surveys paper bolds the table title, while AEJ Applied and AEJ Policy papers keep figure titles and notes unbolded. Sample a few real papers before choosing, and keep the deliverable internally consistent rather than matching any single source.
+- When a word-count rule counts only required prose, exclude contents pages, exhibit lists, captions, notes, tables, and placeholders, and count each required section separately. A plausible cover total can hide a section that is over or under its own range.
