@@ -115,3 +115,9 @@
 - 致谢只写非作者贡献与资助披露：资助机构与编号、数据或技术协助、编辑/研讨评论、利益冲突与免责声明。不要把团队内部分工、工具使用或决策过程写进致谢或序；那属于过程元信息。
 - 无外部资助的本科课程论文没有义务编造致谢内容。宁可留空或只写真实的课程指导与数据提供感谢，也不要虚构资助编号、姓名或许可。
 - Front-matter conventions are jurisdiction-specific. A journal style guide may put acknowledgments in a first-page footnote and omit a preface, while a university thesis guide requires a preface with a student-contribution statement. When a reviewer asks whether to keep a preface, cite both sources, keep it if the university guide requires it, and write a short substantive-thanks acknowledgment rather than adding team division-of-labour detail.
+
+## 五十一、分段词数与题注加粗的口径
+
+- 稿件要求常给分段词数而不是全文总词数。封面总数合理不能替代逐节核算；占位符节可能只有几个词，必须单独报出。
+- AEA 风格指南不要求 Table/Figure/Notes 关键词加粗。图表题注与注释全篇统一不加粗是稳妥默认，除非课程模板或目标期刊另有明文。
+- 出版信息只放真实可核项目：通讯作者联系方式、分类码、关键词、致谢。资助与利益冲突只在真实存在时写，不为填满版面编造。
