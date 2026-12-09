@@ -409,3 +409,10 @@ For document types that are unfamiliar, check the standard composition, readabil
 - Main economics guidance does not require a blank line before or after every exhibit. AEA guidance asks for 1.5 spacing throughout and uses horizontal rules plus white space for table structure. APA allows one blank double-spaced line between an embedded figure and text. State the chosen guide before editing.
 - In published economics papers, hierarchy comes from title position and smaller note type: table titles above tables, figure titles above figures, notes below, source after other notes. Copying that hierarchy is safer than adding ad hoc blank paragraphs.
 - When a style defines alignment or indent, check every exhibit for paragraph-level overrides. One or two captions without overrides can look visibly different from the rest.
+
+## Exhibit design within a fixed formatting brief
+
+- When a course or style brief fixes 1.5 spacing and 12-point type, adopt hierarchy through position and rules rather than smaller note type or blank paragraphs. Table and figure titles above the exhibit, notes below, and source after the other notes are compatible with that brief.
+- Horizontal rules alone (top, header separator, bottom; no vertical lines) reproduce the booktabs look seen in published economics tables. Right-align numeric columns and left-align variable labels for scannability.
+- Published papers often use a smaller note font, but a fixed 12-point brief overrides that. Keep the note font at body size and use 1.5 spacing there too; the result is more compliant even if it differs from journal camera-ready copy.
+- Keep captions with their exhibits using keep-with-next. A caption that floats away from its table or figure is a bigger defect than the missing blank line it was meant to replace.
