@@ -1,4 +1,5 @@
 > 来源：2026-12-05 从 `hansenlin05/agent-shared-knowledge` 迁入。原文为跨项目通用方法，与 AI 协作规范分库后归入本库。正文保持原样，不在此文件内独立维护迁移说明。
+> 层：**方法**（本库权威，操作手册）。证据版：[web-research/human-review-signals.md](https://github.com/hansenlin05/web-research/blob/main/human-review-signals.md)。
 
 # 人类审阅者识别信号与人类习惯模仿
 
@@ -37,7 +38,7 @@
 
 ### 语言与语法层
 
-- AI 词汇高密度且成串出现。词表按年代迁移：2023–2024 为 delve、pivotal、tapestry、testament、vibrant；2024–2025 为 align with、fostering、showcasing、underscore；2026 起为 leverage、prioritize、multifaceted、steady、quietly，句子更短、更受 8–20 词约束。一两个词是巧合，成串才是强信号。
+- AI 词汇高密度且成串出现。一两个词是巧合，成串才是强信号。（词表已由第八节按模型时代的分组替代并细化，含逐词精度边界；本条不再维护年代明细。）
 - 回避简单系动词：用 serves as、marks 替代 is/are；用 features、offers 替代 has。
 - 否定平行结构："not just X, but also Y""not X, but Y""Y rather than X"，先否定一个没人提过的说法再翻转。
 - 三段式（rule of three）：形容词三项或短语三项，用来让浅层分析显得全面。出现在编辑摘要这类通常不会讲究修辞的地方，信号更强。

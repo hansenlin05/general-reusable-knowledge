@@ -1,4 +1,5 @@
 > 来源：2026-12-05 从 `hansenlin05/agent-shared-knowledge` 迁入。原文为跨项目通用方法，与 AI 协作规范分库后归入本库。正文保持原样，不在此文件内独立维护迁移说明。
+> 层：**方法**（本库权威，操作手册）。证据版：[web-research/audit-methodology.md](https://github.com/hansenlin05/web-research/blob/main/audit-methodology.md)。
 
 # 代码与注释审计方法论（跨项目可复用）
 
