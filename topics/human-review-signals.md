@@ -187,6 +187,8 @@
 - 预置状态标记：交付物携带生成流程的状态脚手架（预先置为 declined 的评审模板、不该存在的保护模板）。
 - 突然的风格断层：同一作者的其他文本（尤其早于 2022-11）语法平平，新增文本突然完美；长期用 AI 的作者，其文本风格会随模型代际逐年漂移。风格跨年代保持一致则更像人。
 - 知识截止声明（2022–2023，历史）："as of my last knowledge update"；现罕见，可作定年。
+- **纠正性框架命中要逐处看语义，不能按否定句式判信号**。`not X, but Y` / `is real, not a campaign line` 这类负向平行，若 X 与 Y 都是具体名词主张（如 "not hope or volunteers. It is seats and Aeroplan points"），是人工写作的修辞对比，不属于"推测应被当作 X 而非已证实 Y"的空泛纠正框架。判定依据是 counterpart 是否具体可核查，不是否定词是否出现。
+- **标点单调是弱信号，须与句长分布合判**。全文零 em dash、零分号、零感叹号时按新口径可疑，但若句长分布健康（mean 与 SD 有差、存在 <10 词短句与 20 词以上长句、无 >=30 词尾部），且体裁本就克制（商业信函），则不构成 AI 判定依据。不要只凭标点种类数量下结论。
 - 戛然而止（abrupt cut-offs）：文本在句中截断，可能是 token 限制；也见于复制粘贴损坏或抄袭，非可靠信号。
 - 聊天残留英文补全（与第二节中文清单互补）：I hope this helps、Of course!、Certainly!、You're absolutely right!、Would you like...、is there anything else、let me know、here is a...、[check/verify/confirm]...before [publishing/submitting]。
 - 模板化用户页（WP:AIUSERPAGE）：固定格式 + "Welcome To My User Page! / About Me / My Interests / Let's Connect!"式标题 + emoji + Markdown 粗体残留。对个人主页真实性审计直接适用：个人主页出现这组标题与组件堆砌，是 AI 生成用户页的典型形态。
