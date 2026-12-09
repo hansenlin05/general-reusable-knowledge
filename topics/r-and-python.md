@@ -57,3 +57,9 @@ Reusable workflow rules for analysis scripts that must be reproduced, audited, o
 - 批量替换表格单元格文字后，必须重新打开文件 dump 全部目标单元格文本做回读验证，不能只信脚本退出码。
 - 同一段落要"用新句替换旧句"时，若代码是追加新 run 而不是改第一个 run，旧句不会消失，最终整段读起来是旧句+新句拼在一起。改写一律走"第一个 run 写新文本、其余 run 从 XML 删除"，改完 dump 段落全文确认只出现一次；不能只在末尾加 run 了事。
 - 表格单元格同样可能含多个 run（排版过的文档常见）。覆盖单元格文字要清掉多余 run，否则旧内容残留。回读时逐格 dump `cell.text`，不要用文件哈希或脚本退出码判断是否改对。
+
+## Word text edits and contents page checks
+
+- Editing `word/document.xml` directly with ElementTree preserves every other part of the package. Register the `w` namespace before writing, and copy all untouched zip parts instead of rebuilding the file.
+- Two replacement modes solve different cases. Put the new text in the first run and blank the rest for a whole paragraph with uniform formatting. Replace inside one `w:t` node for a short phrase in an equation or mixed-format line. Assert the expected hit count for every phrase before writing anything.
+- A contents page stores its displayed number as a field result. Change the last non-empty text node in the matching `PAGEREF` paragraph. Do not touch the field code. Check all cached numbers against a rendered PDF after any edit; the displayed page is the physical page minus the number of front-matter pages.
