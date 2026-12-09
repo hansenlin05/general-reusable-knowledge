@@ -121,3 +121,6 @@
 - 稿件要求常给分段词数而不是全文总词数。封面总数合理不能替代逐节核算；占位符节可能只有几个词，必须单独报出。
 - AEA 风格指南不要求 Table/Figure/Notes 关键词加粗。图表题注与注释全篇统一不加粗是稳妥默认，除非课程模板或目标期刊另有明文。
 - 出版信息只放真实可核项目：通讯作者联系方式、分类码、关键词、致谢。资助与利益冲突只在真实存在时写，不为填满版面编造。
+- Reviewer notes on a results section often target wording that implies a stronger claim than the estimate supports. Replace "survives a placebo test" with the concrete fact (the prior-year estimate stays negative after adding next-year spending, and the next-year coefficient is imprecise), and align the plain-language summary with the abstract on which side of the gap moves. When a control's predicted sign depends on the gap being defined as father minus mother, state the channel in that direction or leave the sign unsigned.
+- A robustness note that justifies keeping the untrimmed model by "retaining all observations" is wrong when trimming only changes extreme values and both models use the same count. Justify instead with the small change in the estimate and the fit statistic to three decimals.
+- When a table is described as adding controls one at a time, state whether the additions run across rows or columns and name the row that repeats the full model. A subgroup table that splits a sample should carry the full-sample row so the reader can compare against the split without opening another table.
