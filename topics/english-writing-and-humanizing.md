@@ -202,3 +202,4 @@ only the revised text.
 - 词频过度使用是逐词的，不能推广到同义词族（A 词高频不代表其同义词高频）。逐词替换清单（如 delve → dig into）只对清单上的词有意义，不要按同义词批量清洗；替换后通读，防止换出另一种腔调。注意字面义：underscore 可指下划线或配乐，逐词扫描时先判词义再判命中。
 - 聊天残留的英文形态补全，交稿前与中文残留（"当然可以""希望对你有帮助""需要我调整吗"）一起扫描：I hope this helps、Of course!、Certainly!、You're absolutely right!、Would you like...、is there anything else、let me know、here is a...、[check/verify/confirm]...before [publishing/submitting]。
 - 检测侧对应条目（检索失败声明、纠正性框架、模型时代词汇表、commit message 平移）见同库 `human-review-signals.md` 第八节，同日更新。
+- 用户 2026-12-10 明确口径：生成内容中继续禁用破折号作为短语连接词，允许其作为单词连接词与其他正常用途。维基原页的"标点单调"观察只描述检测侧反向信号，不推翻本条写作禁令。此前把两者对立、建议放宽破折号规则的推断已撤回。审计脚本中的短语破折号检查维持 error，不降级。
