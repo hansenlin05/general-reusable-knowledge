@@ -129,3 +129,11 @@
 - A reviewer's conditional suggestion to reorient a subset table should be checked against earlier scoring comments. If a prior rubric deduction explicitly required column titles to name the sample, convert the sample groups into columns and state that orientation in the note.
 - Before adding a figure that a reviewer says is missing, inspect the current deliverable. A chart described as "on the poster" may already be embedded there; the useful action is then to add the same chart to the paper with its own caption, note, in-text pointer, and list entry.
 - A confidential peer evaluation drafted mid-project can become factually false before its submission date: a member recorded as "not delivered" may deliver later, which invalidates both the comment and the low score justified by it. Re-read the delivery log against the evaluation on the submission date, not on the drafting date, and treat any past-tense absence claim as a live claim requiring fresh evidence.
+
+## 五十二、终稿全文通读的机械与语义闸门
+
+- 全文通读必须同时读提取文本和渲染页面。文本正确仍可能出现图题、Notes、表格注释跨页分离；图块用 `keepNext` 串联图片与题注，再用 `keepLines` 锁住注释，导出后按页核验。
+- PDF 文本断言先做空白归一化再匹配。换行、断词和表格提取会把完整句子拆开，直接子串匹配会产生假失败；归一化后再报告缺失。
+- 文风硬项要进入扫描器：百分比统一用 `%`、数字口径、禁用连接破折号、占位符、工具痕迹和 LaTeX 残留。官方数据集名、引文原题等逐字名称应列白名单，不能为了风格统一改掉专名。
+- 表注和结果句要检查限定范围。表内某行报告隐含变化或斜率时，表注不能把所有行都描述为系数；不显著估计应写成一致性检查或方向性线索，不能写成证明某种机制不存在的强证据。
+- 每次重导后重新记录页数、文件哈希、图表同页状态和远端 blob 哈希。只看提交成功或工作树干净，不能证明交付目录、源码和仓库是同一版本。
