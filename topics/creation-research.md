@@ -429,3 +429,13 @@ For document types that are unfamiliar, check the standard composition, readabil
 
 - Reference papers disagree on caption bolding. One Journal of Economic Surveys paper bolds the table title, while AEJ Applied and AEJ Policy papers keep figure titles and notes unbolded. Sample a few real papers before choosing, and keep the deliverable internally consistent rather than matching any single source.
 - When a word-count rule counts only required prose, exclude contents pages, exhibit lists, captions, notes, tables, and placeholders, and count each required section separately. A plausible cover total can hide a section that is over or under its own range.
+
+## 多变体汇报 deck 的参考稿吸收与派生（2026-12-14 补）
+
+- 参考稿对齐分两层：概念层（目录大写编号、编号区透明底、章节页超大透明底序号、首页错落巨字）与素材层（胶片带、角饰、印章、光晕）。先对真实文件做包级审计（关系表、媒体指纹、组形状）再决定吸收；只看文字稿会漏掉素材层。
+- 派生配色版不要按媒体文件名替换素材：插图或插页会让 `ppt/media` 重新编号。用像素尺寸加哈希定位目标，派生后采样非透明像素平均色确认色相。
+- 同源多版做图片核验先建立页序映射再比 dHash；转码或重编码导致的 SHA-1 差异不等于内容缺失。"只保留真实图片"若只属于某一变体，不可推广到改造版。
+- 密集数据页的修法：8 个指标塞进 2×4 矮卡会断行堆积；改为 2 列宽卡、卡高约 110pt、数字单行、行距 4–6pt，文字不删且可读。换字体后必须重渲染回归。
+- 同页多个同类卡片出现顶格或重叠时，统一改色条高度、正文起点与行距三处，全部实例一起修再渲染；只修第一处会二次返工。
+- 章节页/目录页把实心编号块改透明底、阿拉伯数字改大写，可显著减轻视觉重量且不改文字内容。参考稿字体缺失时先统一到本机已装标准字体再比较视觉，否则差异来自渲染而非设计。
+- 演讲者备注与正文同属保真对象：重建版式后逐页比对备注条数与内容，不用"自由发挥"解释备注差异。
