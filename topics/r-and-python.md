@@ -2,7 +2,7 @@
 
 # R and Python Working Conventions
 
-Reusable workflow rules for analysis scripts that must be reproduced, audited, or explained by a person. Concrete failure cases live in `03_pitfalls/PITFALLS.md`; this file states the workflow around them.
+Reusable workflow rules for analysis scripts that must be reproduced, audited, or explained by a person. Concrete failure cases live in the agent repository's root `PITFALLS.md` symptom index and its `pitfalls/` topic files; this file states the workflow around them.
 
 ## Layout and paths
 

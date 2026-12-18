@@ -103,7 +103,7 @@ document checklists (yomooo, checklistforge, visaclick). Convergent rules:
   traveller does not want to present at the border). Record such exclusions in
   the working document and enforce them on every future sync.
 - Generate documents from a single markdown source with a script; never edit
-  generated docx in place for content changes (see `03_pitfalls/PITFALLS.md`).
+  generated docx in place for content changes (see the agent repository's root `PITFALLS.md` and `pitfalls/files-cloud-and-sync.md`).
   Verify page counts by converting to PDF and counting pages, and spot-check
   rendered pages visually.
 - Deliverable travel documents state the current plan as fact: no "removed X",
