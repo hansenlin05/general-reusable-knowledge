@@ -50,6 +50,9 @@ document checklists (yomooo, checklistforge, visaclick). Convergent rules:
   skeleton. Cancel-and-rebook is not a plan; schedule around what is paid for.
 - Walk-in-only restaurants: arrive shortly before opening; the queue is shortest
   at opening. List same-area backups with addresses in the plan.
+- **Test dinner choices against the earliest possible departure for a variable late activity.** Use the earliest reported reporting time, leave time for the meal and final preparation, and keep the first choice in the same building or nearest block. Drop off-site backups when the early-departure case applies; a packed meal or in-room food is more reliable than a short taxi ride.
+- **Rank restaurant-hour sources before choosing an anchor.** Current venue page first, destination authority second, owner-updated map entry third, and aggregators only as conflict signals. A conflict on the target weekday does not prove closure, but it disqualifies the venue from being the sole anchor; keep it as a same-day phone-confirmation backup.
+- **Disambiguate restaurant names by city and street address.** Same-name venues in different countries can dominate search results. Carry the city and address through search queries, evidence tables and traveller documents. A regulator inspection page proves existence or inspection status, not current opening hours.
 - When a timed-entry activity follows an uncontrollable queue (walk-in dining),
   insert a skippable stop between them; it absorbs overrun without moving the
   timed slot. Prefer slightly earlier timed slots over later ones.
