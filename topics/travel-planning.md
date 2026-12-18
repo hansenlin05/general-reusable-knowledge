@@ -64,6 +64,19 @@ document checklists (yomooo, checklistforge, visaclick). Convergent rules:
   on the sky.
 - Holiday opening hours must be read from the venue's official holiday table,
   which overrides the regular weekly table.
+- For recurring annual events (fireworks, festivals), separate "event confirmed
+  for this year" from "minute-level program published". An official event page
+  can go live carrying only anchor facts (headline time, broadcast start,
+  viewing-spot advice) while the detailed rundown stays pending. Record which
+  layer was verified and at what date: a "program pending" note that outlives
+  the event page's launch becomes a stale claim that hides changed anchor
+  times (for example a show moved from an exact minute to "at midnight").
+- Dynamic single-page ticketing systems cannot be verified by static fetch. A
+  fetch that returns only a shell is not evidence of sold-out or availability;
+  record the redirect chain from the official domain to its ticketing platform
+  as channel-liveness evidence, state explicitly that slot inventory is
+  unverifiable offline, and leave the purchase decision to the buyer's live
+  page.
 - On the departure day of a multi-night stay, do not route back to the hotel:
   check out with luggage, confirm storage at the day's destination in advance,
   and go directly from there to the departure station.
