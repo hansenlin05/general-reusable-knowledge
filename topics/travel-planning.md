@@ -71,6 +71,15 @@ document checklists (yomooo, checklistforge, visaclick). Convergent rules:
   layer was verified and at what date: a "program pending" note that outlives
   the event page's launch becomes a stale claim that hides changed anchor
   times (for example a show moved from an exact minute to "at midnight").
+- For a recurring event, the presenting sponsor's page can stay sparse while
+  the host venue's own news post and event page already publish the minute-level
+  program. Check both layers before recording a program as pending, and quote
+  the host venue's dated post when the sponsor page only carries anchor facts.
+- When an optional employee-escort slot is held in a free-looking afternoon
+  window, check it against fixed blocks in that day's detailed timeline. A
+  bounding description such as "after the campus visit and before dinner" can
+  silently overlap check-in or luggage handling; state the exact minutes and
+  any block that must be compressed.
 - Dynamic single-page ticketing systems cannot be verified by static fetch. A
   fetch that returns only a shell is not evidence of sold-out or availability;
   record the redirect chain from the official domain to its ticketing platform
