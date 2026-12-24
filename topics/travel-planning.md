@@ -117,6 +117,20 @@ document checklists (yomooo, checklistforge, visaclick). Convergent rules:
   archive declaration, delete the obsolete decision blocks, and keep source
   quotes and audit evidence. A retired conclusion left in the body can be
   revived by a later reader.
+- Verify holiday dining and venue hours per exact date and per branch before
+  writing them into an itinerary. A flagship and a mall branch of the same chain
+  can have opposite holiday status, and an event venue that hosts a special
+  evening program can be closed on the following holiday. Conflicting aggregator
+  hours disqualify a venue from being the sole anchor; keep phone confirmation
+  as a pending check.
+- Do not assume station or hotel facilities from brand norms. Check whether the
+  departure station actually has food counters, WiFi, ATMs and vending machines
+  before planning a packed meal or offline work there. Derive the in-room supply
+  list from the property's official room amenities page, and state explicitly
+  which personal care and water items are unconfirmed and should be carried.
+- Keep ticket status fields consistent across every deliverable. A timed-entry
+  ticket that is still a todo must not be described as purchased in a pocket
+  guide or day-by-day row, even when another file lists it as the top priority.
 
 ## 3. Travel-document production
 
