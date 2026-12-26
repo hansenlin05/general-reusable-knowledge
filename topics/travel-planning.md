@@ -131,6 +131,14 @@ document checklists (yomooo, checklistforge, visaclick). Convergent rules:
 - Keep ticket status fields consistent across every deliverable. A timed-entry
   ticket that is still a todo must not be described as purchased in a pocket
   guide or day-by-day row, even when another file lists it as the top priority.
+- Reconcile paid bookings against the primary confirmation email before finalizing
+  the itinerary. The ticketed arrival window can differ from the planned slot, and
+  a purchase task left open in the checklist after payment is a status conflict.
+- When a traveller wants to avoid cross-border card fees, compare the card's
+  foreign-currency conversion markup with a local exchange bureau's buy-sell
+  spread and check bureau holiday hours. Warn explicitly against credit-card cash
+  advances abroad, which carry both a fixed fee and immediate interest, and note
+  hotel charges that cannot be settled in cash.
 
 ## 3. Travel-document production
 
