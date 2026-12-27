@@ -139,6 +139,16 @@ document checklists (yomooo, checklistforge, visaclick). Convergent rules:
   spread and check bureau holiday hours. Warn explicitly against credit-card cash
   advances abroad, which carry both a fixed fee and immediate interest, and note
   hotel charges that cannot be settled in cash.
+- Compare net foreign-payment cost, not the headline markup. Subtract cash back
+  earned on the converted purchase from the issuer's FX surcharge, then compare
+  that net rate with the bureau's quoted spread and any forgone hotel folio
+  credits. Short trips with modest spend often differ by only a few dollars, so
+  frame cash exchange as budget control and POS-failure backup rather than a
+  meaningful saving.
+- Cash payment does not lower the customary US table-service tip. Separate the
+  POS prompt base (post-tax default percentages versus pre-tax custom entry,
+  which cardholders can also select) from merchant processing fees deducted from
+  card tips, which reduce the server's take-home rather than the customer's bill.
 
 ## 3. Travel-document production
 
