@@ -160,6 +160,17 @@ document checklists (yomooo, checklistforge, visaclick). Convergent rules:
 - Size foreign cash to the specific transactions where cash changes the outcome,
   such as table-service bills with manual pre-tax tips, rather than to the entire
   trip spend. Keep remaining spend on card to preserve folio credits and cash back.
+- Treat a hand-carried official status printout as authoritative over any earlier
+  "pending" note in planning files, and close the corresponding todo. Quote bag
+  policies verbatim: "large bags and suitcases are not permitted" means small
+  bags are allowed and usually implies a complimentary coat check, not a blanket
+  bag ban. Distinguish visitor channels (employee-hosted guest versus public
+  tour) and compare each venue's bag dimensions against the carrier's personal
+  item limit, since they are often not the same size.
+- Keep border-presentation sheets to itinerary facts and travel status. Detailed
+  pre-entry application steps, fee schedules and third-country re-entry policy
+  explanations belong in planning files, not in the document handed to a border
+  officer.
 
 ## 3. Travel-document production
 
