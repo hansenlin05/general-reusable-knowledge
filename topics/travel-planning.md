@@ -171,6 +171,15 @@ document checklists (yomooo, checklistforge, visaclick). Convergent rules:
   pre-entry application steps, fee schedules and third-country re-entry policy
   explanations belong in planning files, not in the document handed to a border
   officer.
+- Separate originals from copies in traveller-facing rules. Passports, visa foils,
+  and any physical status permit must be carried as originals in hand luggage,
+  with photocopies and offline photos kept separately as loss backups; booking
+  confirmations, tickets, funds evidence, and a one-page trip overview can be
+  printed or offline digital copies. Verify electronic enrollment rules before
+  calling a printout mandatory: some programs confirm status electronically and
+  only recommend printing for records. Fill verifiable traveller fields from
+  first-party documents and leave unknown fields explicitly blank instead of
+  guessing.
 
 ## 3. Travel-document production
 
