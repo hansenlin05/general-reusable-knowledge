@@ -149,6 +149,17 @@ document checklists (yomooo, checklistforge, visaclick). Convergent rules:
   POS prompt base (post-tax default percentages versus pre-tax custom entry,
   which cardholders can also select) from merchant processing fees deducted from
   card tips, which reduce the server's take-home rather than the customer's bill.
+- When two travellers share transit, check the region's one-rider-per-card rule
+  before buying a second stored-value card. Modern contactless bank-card tap-to-pay
+  often lets the second rider tap a personal credit card at adult fare with a
+  transfer window, so a second physical card is unnecessary. Check exceptions
+  separately: some operators accept only their own stored-value card or a
+  machine-issued paper ticket at their gates, and some have ended free transfers
+  from stored value. Also check whether fare inspectors ask for the card's last
+  four digits.
+- Size foreign cash to the specific transactions where cash changes the outcome,
+  such as table-service bills with manual pre-tax tips, rather than to the entire
+  trip spend. Keep remaining spend on card to preserve folio credits and cash back.
 
 ## 3. Travel-document production
 
