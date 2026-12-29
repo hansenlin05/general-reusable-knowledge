@@ -171,6 +171,19 @@ document checklists (yomooo, checklistforge, visaclick). Convergent rules:
   pre-entry application steps, fee schedules and third-country re-entry policy
   explanations belong in planning files, not in the document handed to a border
   officer.
+- Do not place foreign embassy or consulate hotlines on a border-presentation
+  sheet. Official visitor-admission guidance asks for identity, purpose, funds
+  and departure evidence, not foreign mission contacts. Keep consular hotlines
+  in the traveller phone list and paper emergency card instead. Identify which
+  consular district covers the destination city, and verify the current central
+  number on the mission official page because older directory numbers can be
+  stale.
+- A carry-on suitcase that stays with the travellers is not equivalent to checked
+  baggage. Do not build the loss drill around the suitcase disappearing. Model
+  the backpack carrying documents and payment as the real loss scenario, and
+  treat suitcase risks as misplacement, wrong claim or a hotel-handover error.
+  Keep cash split for payment separation and backpack-contingency relief rather
+  than for a checked-baggage loss assumption.
 - Separate originals from copies in traveller-facing rules. Passports, visa foils,
   and any physical status permit must be carried as originals in hand luggage,
   with photocopies and offline photos kept separately as loss backups; booking
