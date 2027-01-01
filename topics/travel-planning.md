@@ -50,6 +50,19 @@ document checklists (yomooo, checklistforge, visaclick). Convergent rules:
   skeleton. Cancel-and-rebook is not a plan; schedule around what is paid for.
 - Walk-in-only restaurants: arrive shortly before opening; the queue is shortest
   at opening. List same-area backups with addresses in the plan.
+- **Do not build an itinerary block around a long stationary wait.** A multi-hour
+  dead window in one place feels boring in execution even when the calendar fits.
+  Convert it into a movable or active segment, or set an anchor whose opening or
+  busy period occupies the window.
+- **Time arrival to when a venue actually becomes lively, not to the earliest
+  entry.** Some venues stay quiet until a particular hour (for example a public
+  center or food hall that only fills around 7pm). Confirm that window and set
+  arrival to it; arriving early manufactures the dead wait the schedule was
+  trying to absorb.
+- **For unavoidable long waits and long rail segments, carry portable
+  entertainment and remind the traveller to bring it.** Put a handheld game
+  console or equivalent into the carry inventory as a named row, so the reminder
+  survives packing and is not an afterthought.
 - **Test dinner choices against the earliest possible departure for a variable late activity.** Use the earliest reported reporting time, leave time for the meal and final preparation, and keep the first choice in the same building or nearest block. Drop off-site backups when the early-departure case applies; a packed meal or in-room food is more reliable than a short taxi ride.
 - **Rank restaurant-hour sources before choosing an anchor.** Current venue page first, destination authority second, owner-updated map entry third, and aggregators only as conflict signals. A conflict on the target weekday does not prove closure, but it disqualifies the venue from being the sole anchor; keep it as a same-day phone-confirmation backup.
 - **Disambiguate restaurant names by city and street address.** Same-name venues in different countries can dominate search results. Carry the city and address through search queries, evidence tables and traveller documents. A regulator inspection page proves existence or inspection status, not current opening hours.
