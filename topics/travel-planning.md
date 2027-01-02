@@ -211,6 +211,31 @@ document checklists (yomooo, checklistforge, visaclick). Convergent rules:
   only recommend printing for records. Fill verifiable traveller fields from
   first-party documents and leave unknown fields explicitly blank instead of
   guessing.
+- Grade transport by continuous functional walking for low-energy travellers:
+  set an explicit threshold around 20 to 25 minutes, replace any longer stretch
+  with transit or a taxi, and do not count strolling inside an attraction as a
+  walking segment. Concentrate the paid rides immediately before the single
+  unmissable anchor instead of distributing them across the whole day.
+- Read event access notices for their qualifier before treating a time as a
+  hard cutoff. "Progressively limited access to the grounds from entryways in
+  the vicinity of <landmark>" restricts only those entryways, not the whole
+  venue, so a later arrival is possible but front positions near the landmark
+  are lost. Quote the scope and the time separately in the plan.
+- A university campus is not an open attraction during term breaks. Check the
+  academic calendar, library hours and visitor-centre hours together: outside
+  term the teaching buildings use card access, the library and visitor centre
+  may be closed for the entire break, and only outdoor quads remain. Treat the
+  result as an exterior walk, not a campus visit with interior stops.
+- Once a timed-entry reservation is confirmed, recalculate every earlier
+  walk-in stop from the reservation time backwards. The old planned arrival at
+  the walk-in venue is stale; a confirmed 11:30 slot moves a no-reservation
+  lunch from 11:30 to roughly 12:00 even when the original chain was built the
+  other way round.
+- Do not spawn a new paper card for a subset of information already in the
+  itinerary. Transport rules, emergency numbers and daily chains are slices of
+  the same chain; a separate sheet creates a second version that drifts. Fix
+  the paper set at one double-sided quick-reference sheet plus one border
+  overview, and add new facts by editing and reprinting those two files.
 
 ## 3. Travel-document production
 
